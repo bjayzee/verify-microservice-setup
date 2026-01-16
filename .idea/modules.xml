@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/api-brigde-service/api-bridge.iml" filepath="$PROJECT_DIR$/api-brigde-service/api-bridge.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/oneverify.iml" filepath="$PROJECT_DIR$/.idea/oneverify.iml" />
+      <module fileurl="file://$PROJECT_DIR$/platform-service/platform.iml" filepath="$PROJECT_DIR$/platform-service/platform.iml" />
+    </modules>
+  </component>
+</project>
